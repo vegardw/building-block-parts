@@ -5,9 +5,14 @@ build
 *.log
 coverage
 public/THIRD_PARTY_NOTICES.txt
-notes
-CLAUDE.md
-AGENTS.md
 test-results
 playwright-report
 .wrangler
+# Private agent/working material
+/notes/
+# When the repository is public, or STATUS.md holds details kept out of Git:
+/STATUS.md
+# Only when public and AGENTS.md contains private context:
+/AGENTS.md
+# With an ignored AGENTS.md, a CLAUDE.md adapter (only @AGENTS.md) too:
+/CLAUDE.md
